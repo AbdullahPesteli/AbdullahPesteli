@@ -1,6 +1,6 @@
 <!-- Profile README · Abdullah Peşteli -->
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Abdullah Peşteli — VFX, Motion Design and AI Systems" width="100%">
+  <img src="./assets/profile-identity.svg" alt="Abdullah Peşteli — VFX, Motion Design and AI Systems" width="49%"> <img src="./assets/motion-field.gif" alt="Procedural 3D motion field, seamless five-second loop" width="49%">
 </p>
 
 I'm a **VFX artist and motion designer** building tools at the intersection of visual production, automation and AI. I work across compositing, 3D and post-production, with a particular interest in making creative workflows faster and more reliable.
