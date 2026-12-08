@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="306" viewBox="0 0 1200 306" role="img" aria-labelledby="title desc">
+<title id="title">Abdullah Peşteli — VFX, Motion and AI</title><desc id="desc">Cinematic dark title card with violet light, a perspective stage and abstract LED panels.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111722"/><stop offset="1" stop-color="#080b12"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#29254b"/><stop offset=".55" stop-color="#63599a"/><stop offset="1" stop-color="#b5b5e2"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#8870d6" stop-opacity=".25"/><stop offset="1" stop-color="#8870d6" stop-opacity="0"/></radialGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8770c5" stop-opacity=".28"/><stop offset="1" stop-color="#8770c5" stop-opacity="0"/></linearGradient>
+<clipPath id="panel"><path d="M795 69L1169 25V201L795 187Z"/></clipPath>
+<pattern id="pixels" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H6M0 0V6" stroke="#101324" stroke-opacity=".25" stroke-width=".65"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="1199" height="305" rx="13" fill="url(#bg)" stroke="#30363d"/>
+<ellipse cx="990" cy="142" rx="300" ry="190" fill="url(#glow)"/>
+<g opacity=".43" stroke="#7773aa" fill="none"><path d="M680 240Q858 13 1185 20"/><path d="M709 244Q889 51 1190 45"/><path d="M785 38L785 202M978 17L978 211M1169 17L1169 219" opacity=".45"/><path d="M726 245L1189 222M693 276L1190 265M800 198L656 300M895 204L838 305M988 208L1039 305M1091 214L1197 287" opacity=".4"/></g>
+<path d="M795 69L1169 25V201L795 187Z" fill="url(#screen)" stroke="#a6a0d1" stroke-opacity=".7"/>
+<g clip-path="url(#panel)"><path d="M775 179L865 100L902 130L961 70L1004 126L1087 47L1198 174V225H775Z" fill="#c2c5e4" opacity=".55"/><path d="M770 182L856 143L901 166L974 119L1031 157L1091 98L1184 172V228H770Z" fill="#47416d"/><path d="M770 196L884 177L932 193L1025 165L1123 195L1190 179V230H770Z" fill="#27263f"/><rect x="790" y="18" width="390" height="190" fill="url(#pixels)"/><path d="M920 40V208M1045 30V209" stroke="#181b2b" stroke-opacity=".55"/></g>
+<path d="M795 195L1169 209L1190 298H741Z" fill="url(#floor)" opacity=".55"/>
+<g fill="#090c13" stroke="#77809c" stroke-width="1"><rect x="742" y="175" width="57" height="28" rx="4"/><path d="M799 180L815 174V204L799 199Z"/><rect x="756" y="164" width="29" height="10" rx="2"/><path d="M768 203V220M768 220L740 263M768 220L796 263M768 220L769 267" stroke="#8b8aa2" stroke-width="3" stroke-linecap="round"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+<text x="47" y="48" fill="#9b9bb5" font-size="13" letter-spacing="3">VISUAL SYSTEMS / CREATIVE TOOLS</text>
+<text x="44" y="111" fill="#eeeafc" font-size="54" font-weight="700" letter-spacing="-1.8">Abdullah Peşteli</text>
+<text x="47" y="153" fill="#b6a6ef" font-size="22" font-weight="500">VFX · Motion Design · AI Systems</text>
+<path d="M47 176H623" stroke="#303746"/>
+<text x="47" y="209" fill="#c3cad8" font-size="19">I build visuals, creative tools and intelligent workflows.</text>
+<text x="47" y="237" fill="#a7b0c0" font-size="16">From the timeline to the systems behind it.</text>
+<g fill="#9b9bb5" font-size="12" letter-spacing="1.7"><text x="47" y="280">COMPOSITING</text><text x="174" y="280">3D &amp; SIMULATION</text><text x="331" y="280">AUTOMATION</text><text x="453" y="280">RESEARCH</text></g>
+</g></svg>
